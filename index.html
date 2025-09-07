@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Slider</title>
+
+    <!-----Font Awesome CDN Link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!------Bootstrap link------>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-----custom css link------>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+
+<div class="container py-4">
+    <h1 class="text-center mb-4 text-warning"><em>Welcome To My Restaurant</em></h1>
+    
+    <!-- Main Slider -->
+    <div class="slider-container">
+      <img id="mainImage" src="https://b.zmtcdn.com/data/pictures/7/19258257/5c748b841588a5aedd8815241642975c.jpg?fit=around|960:500&crop=960:500;*,*" class="main-image img-fluid show" alt="Slider Image">
+
+      <!-- Prev/Next buttons -->
+      <button class="nav-btn prev-btn" onclick="prevImage()">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="nav-btn next-btn" onclick="nextImage()">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- Thumbnails Carousel -->
+    <div class="row mt-4 g-2">
+      <div class="col-4 col-sm-3 col-md-2">
+        <img src="https://everythingjerseycity.com/wp-content/uploads/2019/09/International-Cuisines.jpg" class="img-fluid thumb-img active-thumb" onclick="changeImage(this,0)">
+      </div>
+      <div class="col-4 col-sm-3 col-md-2">
+        <img src="https://thumbs.dreamstime.com/b/delicious-crispy-fried-chicken-burger-exploding-wooden-table-delicious-crispy-fried-chicken-burger-exploding-ingredients-329020494.jpg" class="img-fluid thumb-img" onclick="changeImage(this,1)">
+      </div>
+      <div class="col-4 col-sm-3 col-md-2">
+        <img src="https://images.stockcake.com/public/3/0/6/30627924-3db7-46ef-8287-0132737bcd43_large/cheesy-pizza-slice-stockcake.jpg" class="img-fluid thumb-img" onclick="changeImage(this,2)">
+      </div>
+      <div class="col-4 col-sm-3 col-md-2">
+        <img src="https://media.istockphoto.com/id/1352474720/photo/fresh-paneer-roll-with-fresh-tomatos-salad-cheese-and-onions-isolated-on-bright-blue.jpg?s=612x612&w=0&k=20&c=QK9_TYlJnJWTIV__nJ0oxik6Mc9q37gKtQCLPrBY514=" class="img-fluid thumb-img" onclick="changeImage(this,3)">
+      </div>
+      <div class="col-4 col-sm-3 col-md-2">
+        <img src="https://i.ytimg.com/vi/h2dYNypLgDM/sddefault.jpg?v=60c3798e" class="img-fluid thumb-img" onclick="changeImage(this,4)">
+      </div>
+      <div class="col-4 col-sm-3 col-md-2">
+        <img src="https://i.pinimg.com/originals/41/ef/71/41ef711f8698495c4a7a1f7d3029cdd5.gif" class="img-fluid thumb-img" onclick="changeImage(this,5)">
+      </div>
+    </div>
+  </div>
+
+
+
+<!-----Bootstrap js link-------->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+<!--------custom javascript link------>
+    <script src="./index.js"></script>
+  </body>
+  </html>

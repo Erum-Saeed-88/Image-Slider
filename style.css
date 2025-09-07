@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+body {
+      background: #f8f9fa;
+    }
+    h1{
+      text-decoration: underline;
+    }
+    .slider-container {
+      position: relative;
+      max-width: 900px;
+      margin: auto;
+    }
+    .main-image {
+      width: 100%;
+      max-height: 500px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px grey;
+      opacity: 0;
+      transition: opacity 0.6s ease-in-out;
+      border: 2px solid orange;
+    }
+    .main-image.show {
+      opacity: 3;
+    }
+    .thumb-img {
+      cursor: pointer;
+      transition: transform 0.3s;
+      border-radius: 8px;
+      width: 450px;
+      height: 170px;
+    }
+    .thumb-img:hover {
+      transform: scale(1.05);
+      border: 2px solid orangered;
+    }
+    .active-thumb {
+      border: 3px solid orange;
+    }
+    /* Next/Prev buttons */
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: orange;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .nav-btn:hover {
+      background: rgba(0,0,0,0.8);
+    }
+    .prev-btn {
+      left: -20px;
+    }
+    .next-btn {
+      right: -20px;
+    }
